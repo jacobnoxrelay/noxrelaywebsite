@@ -44,9 +44,9 @@ const STRINGS = {
     "chip3.value": "IT + Event",
 
     "it.eyebrow": "Für Unternehmen",
-    "it.title": "IT, um die sich jemand kümmert",
+    "it.title": "Ihre IT-Abteilung, auf Abruf",
     "it.lede":
-      "Kleine und mittlere Betriebe brauchen keine eigene IT-Abteilung. Sie brauchen jemanden, der ans Telefon geht und die Sache kennt.",
+      "Die wenigsten Betriebe brauchen jemanden, der fünf Tage die Woche im Haus sitzt. Sie brauchen jemanden, der die Anlage schon kennt, ans Telefon geht und noch am selben Nachmittag da sein kann.",
     "it.1t": "IT-Beratung",
     "it.1b": "Was angeschafft wird, was bleibt und was weg kann. Ohne Verkaufsinteresse an einer bestimmten Marke.",
     "it.2t": "Support und Fehlersuche",
@@ -139,9 +139,9 @@ const STRINGS = {
     "chip3.value": "IT + Events",
 
     "it.eyebrow": "For businesses",
-    "it.title": "Your IT person, without the salary",
+    "it.title": "Your IT department, on call",
     "it.lede":
-      "Ten staff and three printers is not enough work for an IT department. It is enough for one person who knows your setup, answers the phone, and can be there the same afternoon.",
+      "Most small firms do not need someone in the building five days a week. They need someone who already knows the setup, answers the phone, and can be there the same afternoon.",
     "it.1t": "Advice on what to buy",
     "it.1b": "I tell you which machines to replace and which to leave alone. I also tell you what you are paying for twice. I sell no hardware, so I earn nothing either way.",
     "it.2t": "Support when it breaks",
