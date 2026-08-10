@@ -66,17 +66,55 @@ body {
   overflow-x: hidden;
 }
 
-/* One page-tall wash behind everything, so the sections sit on a surface
-   instead of on flat black. Fixed, so it does not scroll with the content. */
+/* The page background, in two fixed layers behind everything.
+ *
+ * Flat black photographs badly and looks cheap on a large screen: there is
+ * nothing for the eye to catch, so the whole thing reads as an empty rectangle.
+ * These layers are deliberately near the edge of visible. If you can point at
+ * them, they are too strong.
+ *
+ * Both are on <body>, so every page carries the identical background: the
+ * landing page, the imprint and the privacy policy sit on one surface. */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -1;
+  z-index: -2;
   background:
-    radial-gradient(58% 42% at 78% 4%, rgba(25, 118, 255, 0.20) 0%, rgba(25, 118, 255, 0) 60%),
-    radial-gradient(48% 38% at 10% 32%, rgba(79, 149, 255, 0.12) 0%, rgba(79, 149, 255, 0) 62%),
-    linear-gradient(180deg, var(--ink) 0%, var(--ink-2) 55%, var(--ink) 100%);
+    /* Two coloured washes, top right and mid left, so the page has a light
+       source rather than an even tint. */
+    radial-gradient(58% 42% at 78% 2%, rgba(25, 118, 255, 0.22) 0%, rgba(25, 118, 255, 0) 60%),
+    radial-gradient(46% 36% at 8% 34%, rgba(79, 149, 255, 0.13) 0%, rgba(79, 149, 255, 0) 62%),
+    radial-gradient(60% 45% at 92% 76%, rgba(25, 118, 255, 0.10) 0%, rgba(25, 118, 255, 0) 64%),
+    /* Five stops rather than three. The extra two are what stop the middle of a
+       long page flattening out into a single value. */
+    linear-gradient(178deg,
+      #05070e 0%,
+      var(--ink-2) 28%,
+      #090d18 52%,
+      var(--ink-2) 76%,
+      #04060c 100%);
+}
+
+/* Grain and a faint grid. Both are drawn, not downloaded: the SVG is an inline
+   data URI, so this costs no request and the privacy policy can go on saying
+   nothing is loaded from another server. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .5;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .016) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .016) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  background-size: 72px 72px, 72px 72px, 160px 160px;
+  /* The grid fades out down the page so it reads as texture at the top and
+     nothing at all by the footer, rather than as a drawn-on graph. */
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 0%, #000 0%, rgba(0, 0, 0, .35) 45%, transparent 85%);
+          mask-image: radial-gradient(120% 90% at 50% 0%, #000 0%, rgba(0, 0, 0, .35) 45%, transparent 85%);
 }
 
 .container { width: min(1180px, 92%); margin-inline: auto; }
@@ -187,9 +225,19 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .hero .lede { margin: 26px 0 32px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* The floating cards. Absolute inside a padded stage so they can overlap the
-   way the reference does, and each one drifts by a different amount. */
-.stage { position: relative; min-height: 380px; }
+/* The floating cards. Absolute inside a padded stage so they can overlap, and
+   each one drifts by a different amount.
+ *
+ * isolation:isolate is load-bearing. The stage is a .reveal, so it animates
+ * from opacity 0 to 1, and any opacity below 1 makes an element a stacking
+ * context. The glow behind the cards used z-index:-1, which stayed inside that
+ * context while the fade ran and then escaped the moment opacity hit exactly 1,
+ * at which point it painted behind the opaque page background and disappeared.
+ * The glow was visible for the length of the transition and no longer, which is
+ * exactly what it looked like: a light that flicks off half a second after load.
+ * Forcing a permanent stacking context and dropping the negative z-index means
+ * the layer order no longer depends on what opacity happens to be. */
+.stage { position: relative; min-height: 380px; isolation: isolate; }
 
 .chip {
   position: absolute;
@@ -199,6 +247,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
   box-shadow: var(--glass-top), 0 24px 60px -30px rgba(0, 0, 0, .9);
   transition: transform .5s var(--ease);
   will-change: transform;
+  z-index: 1;
 }
 .chip .k { display: block; font-family: var(--mono); font-size: .66rem; letter-spacing: .14em;
   text-transform: uppercase; color: var(--faint); }
@@ -217,7 +266,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
     radial-gradient(70% 70% at 30% 20%, rgba(25, 118, 255, .38), rgba(25, 118, 255, 0) 70%),
     linear-gradient(140deg, rgba(25, 118, 255, .28), rgba(79, 149, 255, .06));
   filter: blur(6px);
-  z-index: -1;
+  z-index: 0;
 }
 
 /* ------------------------------------------------------------ marquee ---- */
