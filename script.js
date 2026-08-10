@@ -191,7 +191,7 @@ const STRINGS = {
       "I agree to my details being used to answer this enquiry. What that means in practice is set out in the",
     "contact.consentLink": "privacy policy",
     "contact.note":
-      "The form is delivered by a service called FormSubmit. If you would rather your message did not pass through anyone else, email me or ring instead.",
+      "The form is delivered by a service called FormSubmit. If you would rather your message did not pass through anyone else, email jacob@noxrelay.de or call me.",
     "contact.submit": "Send",
     "contact.direct": "Rather not use a form?",
 
