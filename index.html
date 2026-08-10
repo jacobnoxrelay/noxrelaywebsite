@@ -2,26 +2,27 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nox Relay | IT, Sound und Events aus Düsseldorf</title>
 <meta name="description" content="IT-Beratung, Support und Netzwerke für Unternehmen, dazu DJ-Service, Beschallung und Eventtechnik. Nox Relay aus Düsseldorf.">
 <link rel="canonical" href="https://noxrelay.de/">
 <link rel="icon" href="favicon.png" type="image/png">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#04060c">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nox Relay">
 <meta property="og:url" content="https://noxrelay.de/">
 <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Nox Relay | IT, Sound und Events aus Düsseldorf">
 <meta property="og:description" content="IT-Beratung, Support und Netzwerke für Unternehmen, dazu DJ-Service, Beschallung und Eventtechnik.">
 <meta name="twitter:card" content="summary">
 
 <link rel="stylesheet" href="style.css">
 
-<!-- Local business markup. This is what lets a search engine show the address,
-     the phone number and the opening details rather than just a blue link,
-     which for a business that works in one city is most of the value. -->
+<!-- Local business markup. This is what lets a search engine show the address
+     and the phone number rather than just a blue link, which for a business
+     that works in one city is most of the value. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,93 +57,264 @@
 
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
-<header>
-  <div class="container nav">
-    <img src="logo.png" class="logo" width="680" height="133" alt="Nox Relay">
-    <div class="langs" role="group" aria-label="Sprache / Language">
-      <button type="button" data-lang="de" aria-pressed="true" lang="de">DE</button>
-      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="/"><img src="logo.png" width="680" height="133" alt="Nox Relay"></a>
+
+    <nav class="site-nav" aria-label="Hauptnavigation">
+      <a href="#it" data-i18n="nav.services">Leistungen</a>
+      <a href="#events" data-i18n="nav.events">Events</a>
+      <a href="#about" data-i18n="nav.about">Über uns</a>
+      <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+
+    <div class="bar-actions">
+      <div class="langs" role="group" aria-label="Sprache / Language">
+        <button type="button" data-lang="de" aria-pressed="true" lang="de">DE</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <a class="btn btn-sm" href="#kontakt"><span data-i18n="nav.cta">Anfrage senden</span> <span class="arr" aria-hidden="true">↗</span></a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero">
-  <div class="container">
-    <h1 data-i18n="hero.title">IT. Sound. Events.</h1>
-    <p data-i18n="hero.text">Zuverlässige Lösungen für Unternehmen und Veranstaltungen.</p>
-    <a href="#kontakt" class="cta" data-i18n="hero.cta">Kontakt aufnehmen</a>
-  </div>
-</section>
+  <!-- ------------------------------------------------------------ hero -- -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">IT-Dienstleistungen und Eventtechnik aus Düsseldorf</p>
+        <h1 class="reveal" data-delay="1">
+          <span data-i18n="hero.title1">IT, die läuft.</span>
+          <span class="accent" data-i18n="hero.title2">Sound, der trägt.</span>
+        </h1>
+        <p class="lede reveal" data-delay="2" data-i18n="hero.text">Zwei Handwerke, ein Ansprechpartner.</p>
+        <div class="hero-actions reveal" data-delay="3">
+          <a class="btn" href="#kontakt"><span data-i18n="hero.cta">Unverbindlich anfragen</span> <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="#it" data-i18n="hero.cta2">Leistungen ansehen</a>
+        </div>
+      </div>
 
-<section class="container">
-  <h2 data-i18n="it.title">IT-Services</h2>
-  <div class="cards">
-    <div class="card" data-i18n="it.1">IT-Beratung</div>
-    <div class="card" data-i18n="it.2">Support und Fehlersuche</div>
-    <div class="card" data-i18n="it.3">Netzwerke und Infrastruktur</div>
-  </div>
-</section>
-
-<section class="container">
-  <h2 data-i18n="ev.title">Events und DJ</h2>
-  <div class="cards">
-    <div class="card" data-i18n="ev.1">DJ-Service</div>
-    <div class="card" data-i18n="ev.2">Beschallung</div>
-    <div class="card" data-i18n="ev.3">Licht- und Eventtechnik</div>
-  </div>
-</section>
-
-<section class="container">
-  <h2 data-i18n="about.title">Über Nox Relay</h2>
-  <p data-i18n="about.text">Nox Relay ist die Marke von Lierenfeld IT &amp; Eventservice. Wir verbinden moderne IT-Dienstleistungen mit professioneller Eventtechnik.</p>
-</section>
-
-<section id="kontakt" class="container">
-  <h2 data-i18n="contact.title">Kontakt</h2>
-
-  <form action="https://formsubmit.co/jacob@noxrelay.de" method="POST">
-    <input type="hidden" name="_subject" value="Neue Anfrage über noxrelay.de">
-    <input type="hidden" name="_template" value="table">
-    <!-- Honeypot. A bot fills every field it finds; a person never sees this
-         one, so anything that arrives with it filled is discarded by the
-         service before it reaches the inbox. -->
-    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="honey">
-
-    <label for="name" data-i18n="contact.name">Name</label>
-    <input id="name" type="text" name="name" autocomplete="name" required>
-
-    <label for="email" data-i18n="contact.email">E-Mail</label>
-    <input id="email" type="email" name="email" autocomplete="email" required>
-
-    <label for="message" data-i18n="contact.message">Nachricht</label>
-    <textarea id="message" name="message" rows="5" required></textarea>
-
-    <div class="consent">
-      <input id="consent" type="checkbox" name="Einwilligung Datenschutz" value="ja" required>
-      <label for="consent">
-        <span data-i18n="contact.consent">Ich habe die Datenschutzerklärung gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden.</span>
-        <a href="datenschutz.html" data-i18n="contact.consentLink">Datenschutzerklärung</a>
-      </label>
+      <!-- The floating cards. They drift against the pointer, each by a
+           different amount, so the set reads as depth rather than as one sheet
+           sliding around. Decorative, so they are hidden from assistive tech:
+           every figure in them is stated in the copy as well. -->
+      <div class="stage reveal" data-delay="2" aria-hidden="true">
+        <div class="chip chip-1" data-drift="1.8">
+          <span class="k" data-i18n="chip1.label">Reaktionszeit</span>
+          <span class="v" data-i18n="chip1.value">&lt; 24 Std</span>
+        </div>
+        <div class="chip chip-2" data-drift="1.1">
+          <span class="k" data-i18n="chip2.label">Einsatzgebiet</span>
+          <span class="v" data-i18n="chip2.value">Düsseldorf</span>
+        </div>
+        <div class="chip chip-3" data-drift="2.4">
+          <span class="k" data-i18n="chip3.label">Zwei Bereiche</span>
+          <span class="v" data-i18n="chip3.value">IT + Event</span>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <p class="fineprint" data-i18n="contact.note">Das Formular wird über den Dienst FormSubmit verschickt. Näheres dazu steht in der Datenschutzerklärung.</p>
+  <!-- --------------------------------------------------------- marquee -- -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>IT-Beratung</span><span>Netzwerke</span><span>Support</span><span>Backups</span>
+      <span>DJ-Service</span><span>Beschallung</span><span>Lichttechnik</span><span>Eventtechnik</span>
+      <span>IT-Beratung</span><span>Netzwerke</span><span>Support</span><span>Backups</span>
+      <span>DJ-Service</span><span>Beschallung</span><span>Lichttechnik</span><span>Eventtechnik</span>
+    </div>
+  </div>
 
-    <button type="submit" data-i18n="contact.submit">Nachricht senden</button>
-  </form>
-</section>
+  <!-- -------------------------------------------------------------- IT -- -->
+  <section id="it">
+    <div class="container">
+      <div class="panel reveal">
+        <div class="head">
+          <p class="eyebrow" data-i18n="it.eyebrow">Für Unternehmen</p>
+          <h2 data-i18n="it.title">IT, um die sich jemand kümmert</h2>
+          <p class="lede" data-i18n="it.lede">Kleine und mittlere Betriebe brauchen keine eigene IT-Abteilung.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal" data-delay="1">
+            <span class="num">01</span>
+            <h3 data-i18n="it.1t">IT-Beratung</h3>
+            <p data-i18n="it.1b"></p>
+          </article>
+          <article class="card reveal" data-delay="2">
+            <span class="num">02</span>
+            <h3 data-i18n="it.2t">Support und Fehlersuche</h3>
+            <p data-i18n="it.2b"></p>
+          </article>
+          <article class="card reveal" data-delay="3">
+            <span class="num">03</span>
+            <h3 data-i18n="it.3t">Netzwerke und Infrastruktur</h3>
+            <p data-i18n="it.3b"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------- events -- -->
+  <section id="events">
+    <div class="container">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="ev.eyebrow">Für Veranstaltungen</p>
+        <h2 data-i18n="ev.title">Ton und Licht, die einfach da sind</h2>
+        <p class="lede" data-i18n="ev.lede"></p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal" data-delay="1">
+          <span class="num">01</span>
+          <h3 data-i18n="ev.1t">DJ-Service</h3>
+          <p data-i18n="ev.1b"></p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="num">02</span>
+          <h3 data-i18n="ev.2t">Beschallung</h3>
+          <p data-i18n="ev.2b"></p>
+        </article>
+        <article class="card reveal" data-delay="3">
+          <span class="num">03</span>
+          <h3 data-i18n="ev.3t">Licht- und Eventtechnik</h3>
+          <p data-i18n="ev.3b"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------- how -- -->
+  <section id="how">
+    <div class="container">
+      <div class="panel reveal">
+        <div class="head">
+          <p class="eyebrow" data-i18n="how.eyebrow">Ablauf</p>
+          <h2 data-i18n="how.title">Wie eine Zusammenarbeit aussieht</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal" data-delay="1">
+            <span class="num">01</span>
+            <h3 data-i18n="how.1t">Gespräch</h3>
+            <p data-i18n="how.1b"></p>
+          </article>
+          <article class="card reveal" data-delay="2">
+            <span class="num">02</span>
+            <h3 data-i18n="how.2t">Angebot</h3>
+            <p data-i18n="how.2b"></p>
+          </article>
+          <article class="card reveal" data-delay="3">
+            <span class="num">03</span>
+            <h3 data-i18n="how.3t">Umsetzung</h3>
+            <p data-i18n="how.3b"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------------- about -- -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">Über uns</p>
+        <h2 data-i18n="about.title">Nox Relay</h2>
+      </div>
+      <div class="reveal" data-delay="1">
+        <p data-i18n="about.text1"></p>
+        <p data-i18n="about.text2"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------------- contact -- -->
+  <section id="kontakt">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+        <h2 data-i18n="contact.title">Erzählen Sie kurz, worum es geht</h2>
+        <p class="lede" data-i18n="contact.lede"></p>
+
+        <div class="direct">
+          <p data-i18n="contact.direct">Lieber direkt?</p>
+          <a href="mailto:jacob@noxrelay.de">jacob@noxrelay.de</a>
+          <a href="tel:+4915758497506">+49 157 58497506</a>
+        </div>
+      </div>
+
+      <div class="panel reveal" data-delay="1">
+        <form action="https://formsubmit.co/jacob@noxrelay.de" method="POST">
+          <input type="hidden" name="_subject" value="Neue Anfrage über noxrelay.de">
+          <input type="hidden" name="_template" value="table">
+          <!-- Honeypot. A bot fills every field it can find; a person never sees
+               this one, so anything arriving with it filled is discarded. -->
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="honey">
+
+          <label for="name" data-i18n="contact.name">Name</label>
+          <input id="name" type="text" name="name" autocomplete="name" required>
+
+          <label for="email" data-i18n="contact.email">E-Mail</label>
+          <input id="email" type="email" name="email" autocomplete="email" required>
+
+          <label for="topic" data-i18n="contact.subject">Worum geht es?</label>
+          <select id="topic" name="Thema">
+            <option data-i18n="contact.subjectIt">IT-Anfrage</option>
+            <option data-i18n="contact.subjectEvent">Event oder DJ</option>
+            <option data-i18n="contact.subjectOther">Etwas anderes</option>
+          </select>
+
+          <label for="message" data-i18n="contact.message">Nachricht</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <div class="consent">
+            <input id="consent" type="checkbox" name="Einwilligung Datenschutz" value="ja" required>
+            <label for="consent">
+              <span data-i18n="contact.consent">Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Einzelheiten in der</span>
+              <a href="datenschutz.html" data-i18n="contact.consentLink">Datenschutzerklärung</a>
+            </label>
+          </div>
+
+          <p class="fineprint" data-i18n="contact.note"></p>
+
+          <button class="btn" type="submit"><span data-i18n="contact.submit">Nachricht senden</span> <span class="arr" aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="container">
-    <p data-i18n="foot.owner">Lierenfeld IT &amp; Eventservice · Inhaber: Jacob Lierenfeld</p>
-    <p data-i18n="foot.address">Fürstenwall 55 · 40219 Düsseldorf · Deutschland</p>
-    <p>
-      <a href="impressum.html" data-i18n="foot.imprint">Impressum</a> |
-      <a href="datenschutz.html" data-i18n="foot.privacy">Datenschutz</a>
-    </p>
+    <div class="foot-grid">
+      <div>
+        <img src="logo.png" width="680" height="133" alt="Nox Relay">
+        <p data-i18n="foot.tagline">IT-Dienstleistungen und Eventtechnik aus Düsseldorf.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.navHead">Seite</h4>
+        <a href="#it" data-i18n="nav.services">Leistungen</a>
+        <a href="#events" data-i18n="nav.events">Events</a>
+        <a href="#about" data-i18n="nav.about">Über uns</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.legalHead">Rechtliches</h4>
+        <a href="impressum.html" data-i18n="foot.imprint">Impressum</a>
+        <a href="datenschutz.html" data-i18n="foot.privacy">Datenschutz</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.contactHead">Kontakt</h4>
+        <a href="mailto:jacob@noxrelay.de">jacob@noxrelay.de</a>
+        <a href="tel:+4915758497506">+49 157 58497506</a>
+        <a href="https://maps.google.com/?q=Fürstenwall+55,+40219+Düsseldorf" target="_blank" rel="noopener">Fürstenwall 55, Düsseldorf</a>
+      </div>
+    </div>
+
+    <div class="foot-bar">
+      <span data-i18n="foot.owner">Lierenfeld IT &amp; Eventservice · Inhaber: Jacob Lierenfeld</span>
+      <span>© <span id="year">2026</span> Nox Relay</span>
+    </div>
   </div>
 </footer>
 
