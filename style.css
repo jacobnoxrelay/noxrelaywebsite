@@ -156,15 +156,15 @@ a { color: var(--blue-soft); }
 
 /* -------------------------------------------------------------- eyebrow -- */
 
+/* No marker before the label. A dot, square or bullet here is decoration
+   pretending to be structure: it carries no meaning, and at this size against a
+   dark background it reads as a speck of dust on the screen. The tracking and
+   the colour already separate the label from the heading under it. */
 .eyebrow {
-  display: inline-flex; align-items: center; gap: 9px;
+  display: inline-block;
   font-family: var(--mono); font-size: .72rem; letter-spacing: .16em;
   text-transform: uppercase; color: var(--blue-soft);
   margin: 0 0 18px;
-}
-.eyebrow::before {
-  content: ""; width: 6px; height: 6px; border-radius: 2px;
-  background: var(--blue); flex-shrink: 0;
 }
 
 /* --------------------------------------------------------------- type ---- */
@@ -229,12 +229,13 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
           mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
 }
-.marquee-track { display: flex; width: max-content; gap: 40px; animation: marquee 34s linear infinite; }
+.marquee-track { display: flex; width: max-content; animation: marquee 34s linear infinite; }
 .marquee-track span {
   font-family: var(--mono); font-size: .82rem; letter-spacing: .12em;
   text-transform: uppercase; color: var(--faint); white-space: nowrap;
 }
-.marquee-track span::after { content: "·"; margin-left: 40px; color: var(--blue); }
+/* Separated by space rather than by a bullet, for the same reason. */
+.marquee-track { gap: 64px; }
 /* The track holds the list twice, so -50% lands exactly where it began. */
 @keyframes marquee { to { translate: -50% 0; } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
