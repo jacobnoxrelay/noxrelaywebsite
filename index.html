@@ -3,67 +3,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nox Relay | IT • Sound • Events</title>
-<meta name="description" content="IT-Dienstleistungen, DJ-Service und Eventtechnik aus Düsseldorf.">
+<title>Nox Relay | IT, Sound und Events aus Düsseldorf</title>
+<meta name="description" content="IT-Beratung, Support und Netzwerke für Unternehmen, dazu DJ-Service, Beschallung und Eventtechnik. Nox Relay aus Düsseldorf.">
+<link rel="canonical" href="https://noxrelay.de/">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta name="theme-color" content="#050505">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nox Relay">
+<meta property="og:url" content="https://noxrelay.de/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Nox Relay | IT, Sound und Events aus Düsseldorf">
+<meta property="og:description" content="IT-Beratung, Support und Netzwerke für Unternehmen, dazu DJ-Service, Beschallung und Eventtechnik.">
+<meta name="twitter:card" content="summary">
+
 <link rel="stylesheet" href="style.css">
+
+<!-- Local business markup. This is what lets a search engine show the address,
+     the phone number and the opening details rather than just a blue link,
+     which for a business that works in one city is most of the value. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Nox Relay",
+  "legalName": "Lierenfeld IT & Eventservice",
+  "url": "https://noxrelay.de/",
+  "email": "jacob@noxrelay.de",
+  "telephone": "+4915758497506",
+  "image": "https://noxrelay.de/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Fürstenwall 55",
+    "postalCode": "40219",
+    "addressLocality": "Düsseldorf",
+    "addressCountry": "DE"
+  },
+  "areaServed": "Düsseldorf und Umgebung",
+  "founder": { "@type": "Person", "name": "Jacob Lierenfeld" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT-Beratung" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT-Support und Fehlersuche" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Netzwerke und Infrastruktur" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DJ-Service" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Beschallung" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Licht- und Eventtechnik" } }
+  ]
+}
+</script>
 </head>
 <body>
+
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
 <header>
-<div class="container nav">
-<img src="logo.png" class="logo" alt="Nox Relay">
-<div>
-<button onclick="setLang('de')">DE</button>
-<button onclick="setLang('en')">EN</button>
-</div>
-</div>
+  <div class="container nav">
+    <img src="logo.png" class="logo" width="680" height="133" alt="Nox Relay">
+    <div class="langs" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="de" aria-pressed="true" lang="de">DE</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
 </header>
 
+<main id="main">
+
 <section class="hero">
-<div class="container">
-<h1 id="heroTitle">IT. Sound. Events.</h1>
-<p id="heroText">Zuverlässige Lösungen für Unternehmen und Veranstaltungen.</p>
-<a href="#kontakt" class="cta">Kontakt aufnehmen</a>
-</div>
+  <div class="container">
+    <h1 data-i18n="hero.title">IT. Sound. Events.</h1>
+    <p data-i18n="hero.text">Zuverlässige Lösungen für Unternehmen und Veranstaltungen.</p>
+    <a href="#kontakt" class="cta" data-i18n="hero.cta">Kontakt aufnehmen</a>
+  </div>
 </section>
 
 <section class="container">
-<h2 id="itTitle">IT-Services</h2>
-<div class="cards">
-<div class="card">IT-Beratung</div>
-<div class="card">Support & Troubleshooting</div>
-<div class="card">Netzwerke & Infrastruktur</div>
-</div>
+  <h2 data-i18n="it.title">IT-Services</h2>
+  <div class="cards">
+    <div class="card" data-i18n="it.1">IT-Beratung</div>
+    <div class="card" data-i18n="it.2">Support und Fehlersuche</div>
+    <div class="card" data-i18n="it.3">Netzwerke und Infrastruktur</div>
+  </div>
 </section>
 
 <section class="container">
-<h2 id="eventTitle">Events & DJ</h2>
-<div class="cards">
-<div class="card">DJ-Service</div>
-<div class="card">Beschallung</div>
-<div class="card">Licht- & Eventtechnik</div>
-</div>
+  <h2 data-i18n="ev.title">Events und DJ</h2>
+  <div class="cards">
+    <div class="card" data-i18n="ev.1">DJ-Service</div>
+    <div class="card" data-i18n="ev.2">Beschallung</div>
+    <div class="card" data-i18n="ev.3">Licht- und Eventtechnik</div>
+  </div>
 </section>
 
 <section class="container">
-<h2>Über Nox Relay</h2>
-<p>Nox Relay ist die Marke von Lierenfeld IT & Eventservice. Wir verbinden moderne IT-Dienstleistungen mit professioneller Eventtechnik.</p>
+  <h2 data-i18n="about.title">Über Nox Relay</h2>
+  <p data-i18n="about.text">Nox Relay ist die Marke von Lierenfeld IT &amp; Eventservice. Wir verbinden moderne IT-Dienstleistungen mit professioneller Eventtechnik.</p>
 </section>
 
 <section id="kontakt" class="container">
-<h2>Kontakt</h2>
-<form action="https://formsubmit.co/jacob@noxrelay.de" method="POST">
-<input type="hidden" name="_subject" value="Neue Anfrage über noxrelay.de">
-<input type="text" name="name" placeholder="Name" required>
-<input type="email" name="email" placeholder="E-Mail" required>
-<textarea name="message" placeholder="Nachricht" required></textarea>
-<button type="submit">Nachricht senden</button>
-</form>
+  <h2 data-i18n="contact.title">Kontakt</h2>
+
+  <form action="https://formsubmit.co/jacob@noxrelay.de" method="POST">
+    <input type="hidden" name="_subject" value="Neue Anfrage über noxrelay.de">
+    <input type="hidden" name="_template" value="table">
+    <!-- Honeypot. A bot fills every field it finds; a person never sees this
+         one, so anything that arrives with it filled is discarded by the
+         service before it reaches the inbox. -->
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="honey">
+
+    <label for="name" data-i18n="contact.name">Name</label>
+    <input id="name" type="text" name="name" autocomplete="name" required>
+
+    <label for="email" data-i18n="contact.email">E-Mail</label>
+    <input id="email" type="email" name="email" autocomplete="email" required>
+
+    <label for="message" data-i18n="contact.message">Nachricht</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <div class="consent">
+      <input id="consent" type="checkbox" name="Einwilligung Datenschutz" value="ja" required>
+      <label for="consent">
+        <span data-i18n="contact.consent">Ich habe die Datenschutzerklärung gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden.</span>
+        <a href="datenschutz.html" data-i18n="contact.consentLink">Datenschutzerklärung</a>
+      </label>
+    </div>
+
+    <p class="fineprint" data-i18n="contact.note">Das Formular wird über den Dienst FormSubmit verschickt. Näheres dazu steht in der Datenschutzerklärung.</p>
+
+    <button type="submit" data-i18n="contact.submit">Nachricht senden</button>
+  </form>
 </section>
 
+</main>
+
 <footer>
-<p>Lierenfeld IT & Eventservice · Inhaber: Jacob Lierenfeld</p>
-<p>Fürstenwall 55 · 40219 Düsseldorf · Deutschland</p>
-<p><a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a></p>
+  <div class="container">
+    <p data-i18n="foot.owner">Lierenfeld IT &amp; Eventservice · Inhaber: Jacob Lierenfeld</p>
+    <p data-i18n="foot.address">Fürstenwall 55 · 40219 Düsseldorf · Deutschland</p>
+    <p>
+      <a href="impressum.html" data-i18n="foot.imprint">Impressum</a> |
+      <a href="datenschutz.html" data-i18n="foot.privacy">Datenschutz</a>
+    </p>
+  </div>
 </footer>
 
 <script src="script.js"></script>
