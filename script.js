@@ -121,15 +121,15 @@ const STRINGS = {
     "nav.events": "Events",
     "nav.about": "About",
     "nav.contact": "Contact",
-    "nav.cta": "Start a conversation",
+    "nav.cta": "Get a quote",
 
     "hero.eyebrow": "IT support and event production, Düsseldorf",
     "hero.title1": "IT that stays up.",
     "hero.title2": "Sound that fills the room.",
     "hero.text":
-      "I run two things for a living. Weekdays, I keep small businesses in Düsseldorf online and working. Weekends, I run the sound and lighting at their parties. Both jobs are judged the same way: if I have done them properly, nobody in the building gives the equipment a second thought.",
-    "hero.cta": "Start a conversation",
-    "hero.cta2": "What I do",
+      "I do two jobs. On weekdays I keep small businesses in Düsseldorf running: their computers, their network, their backups. At weekends I run the sound and lighting at parties. Both work the same way. If I do the job well, you never think about the equipment.",
+    "hero.cta": "Get a quote, free",
+    "hero.cta2": "See what I do",
 
     "chip1.label": "I reply within",
     "chip1.value": "24 hours",
@@ -141,45 +141,45 @@ const STRINGS = {
     "it.eyebrow": "For businesses",
     "it.title": "Your IT person, without the salary",
     "it.lede":
-      "Ten people and three printers is not an IT department's worth of work. It is one person who knows your setup, picks up when you call, and can be there the same afternoon.",
+      "Ten staff and three printers is not enough work for an IT department. It is enough for one person who knows your setup, answers the phone, and can be there the same afternoon.",
     "it.1t": "Advice on what to buy",
-    "it.1b": "Which machines to replace, which to leave alone, and what you are paying for twice. I have no reseller deals, so nothing on that list is there to earn me a margin.",
+    "it.1b": "I tell you which machines to replace and which to leave alone. I also tell you what you are paying for twice. I sell no hardware, so I earn nothing either way.",
     "it.2t": "Support when it breaks",
-    "it.2b": "You call, I come out, and I find the actual cause rather than restarting it and hoping. Then you get a note explaining what went wrong, in plain language.",
+    "it.2b": "You call, I come out. I find the cause instead of restarting it and hoping. Afterwards you get a short note saying what broke, in plain language.",
     "it.3t": "Networks and backups",
-    "it.3b": "Wi-Fi that works in the back office as well as the front, cabling somebody can still follow in two years, and backups that have been tested by actually restoring one.",
+    "it.3b": "Wi-Fi that works in the back office, not just at the front desk. Cabling anyone can still follow in two years. Backups I have tested by restoring one.",
 
     "ev.eyebrow": "For events",
     "ev.title": "Sound and lighting, handled",
     "ev.lede":
-      "Company parties, birthdays, weddings. I bring the equipment, set it up, run it all evening and take it away again. That is the whole price, not the starting one.",
+      "Company parties, birthdays, weddings. I bring the gear, set it up, run it all evening and take it away. The quote covers all of that. Nothing gets added later.",
     "ev.1t": "DJ",
-    "ev.1b": "We talk through what you want and, just as usefully, what you cannot stand. On the night I watch the floor and play to the room in front of me.",
+    "ev.1b": "First we agree what you want to hear, and what you cannot stand. On the night I watch the dance floor and play to the room.",
     "ev.2t": "Sound and PA",
-    "ev.2b": "Enough for thirty people in a back room or for a full hall. I set the system up for the room on the day, because the same speakers behave differently in every one.",
+    "ev.2b": "Enough for thirty people, or for a full hall. I tune the system on the day. The same speakers sound different in every room.",
     "ev.3t": "Lighting",
-    "ev.3b": "Lighting that makes the room feel like an occasion instead of pointing a spotlight at your guests. Rigging, cabling and a spare for anything that would stop the night if it failed.",
+    "ev.3b": "Lighting that makes the room feel like an occasion. No spotlights in your guests' faces. I bring the rigging, the cabling, and a spare of anything that could stop the night.",
 
     "how.eyebrow": "How it works",
     "how.title": "What to expect from me",
     "how.1t": "We talk",
-    "how.1b": "You describe the problem or the party. I tell you honestly whether it is something I should be doing, and say so when it is not.",
+    "how.1b": "You tell me what you need. If it is not a job for me, I say so.",
     "how.2t": "You get a price",
-    "how.2b": "In writing, broken down line by line. No day rates that quietly expand and no surprises on the invoice afterwards.",
+    "how.2b": "In writing, broken down line by line. No open-ended day rates. No surprises on the invoice.",
     "how.3t": "I do the work",
-    "how.3b": "On the day we agreed. For an event that means I arrive early, stay for the whole thing, and clear the room afterwards.",
+    "how.3b": "On the day we agreed. For an event I arrive early, stay for the whole thing, and clear the room afterwards.",
 
     "about.eyebrow": "About",
     "about.title": "Nox Relay",
     "about.text1":
-      "Nox Relay is Jacob Lierenfeld, trading as Lierenfeld IT & Eventservice in Düsseldorf. One person, which means the person you speak to first is the person who turns up.",
+      "Nox Relay is Jacob Lierenfeld, trading as Lierenfeld IT & Eventservice in Düsseldorf. It is a one-person business. The person you speak to is the person who turns up.",
     "about.text2":
-      "The two halves have more in common than they look. Both are equipment that has to work quietly in the background while somebody else takes the attention, and both are only noticed when they fail. That is the whole job, in an office or in a function room.",
+      "The two halves are more alike than they look. Both are equipment running in the background while someone else has the room. Both get noticed only when they fail. That is true in an office and at a party.",
 
     "contact.eyebrow": "Contact",
     "contact.title": "Tell me what you need",
     "contact.lede":
-      "A couple of sentences is plenty to start with. I read everything myself and normally reply the same day, at the latest the next working one.",
+      "A couple of sentences is enough to start. Asking costs nothing and commits you to nothing. I read every message myself and usually reply the same day.",
     "contact.name": "Your name",
     "contact.email": "Email",
     "contact.subject": "What is this about?",
@@ -191,7 +191,7 @@ const STRINGS = {
       "I agree to my details being used to answer this enquiry. What that means in practice is set out in the",
     "contact.consentLink": "privacy policy",
     "contact.note":
-      "The form is delivered by a service called FormSubmit. If you would rather your message did not pass through anyone else, email jacob@noxrelay.de or call me.",
+      "This form is sent through a service called FormSubmit. If you would rather it did not go through anyone else, email jacob@noxrelay.de or call me.",
     "contact.submit": "Send",
     "contact.direct": "Rather not use a form?",
 
